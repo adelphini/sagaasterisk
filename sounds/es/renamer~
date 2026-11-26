@@ -1,0 +1,2 @@
+#!/bin/bash
+for a in  `ls *.g711u | cut -f1 -d.`; do mv $a.g711a $a.ulaw; done
