@@ -1,0 +1,17 @@
+;==============================================================
+; Hora_130.txt - Hora Certa (130) no extensions.conf
+; Saga Asterisk SCF(TM) InCompany - Certified Asterisk 22.8
+; Coloque no contexto Features (Dialplan_Saga.txt) ou no [features] do Livro.
+; Áudios: /var/lib/asterisk/sounds/pt_BR/hours (LAB05); o ramal que liga
+; precisa de language=pt_BR. Versão em Lua: Hora_130.lua.
+;==============================================================
+exten => _1002,1,Verbose(1, "Hora Certa via Dialplan")
+ same => n,Answer()
+ same => n,Wait(0.1)
+ same => n,Set(HORA=${STRFTIME(${EPOCH},,%H)})
+ same => n,Set(MIN=${STRFTIME(${EPOCH},,%M)})
+ same => n,ExecIf($["${MIN}" = "00"]?Playback(hours/${HORA}f))
+ same => n,ExecIf($["${MIN}" != "00"]?Playback(hours/${HORA}))
+ same => n,ExecIf($["${MIN}" != "00"]?Wait(0.1))
+ same => n,ExecIf($["${MIN}" != "00"]?Playback(hours/${MIN}m))
+ same => n,Hangup()

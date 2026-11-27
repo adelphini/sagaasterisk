@@ -1,0 +1,13 @@
+# /etc/network/interfaces - exemplo do LAB03 (IP fixo no Debian 13)
+# Troque o nome da interface (ip a), o endereco e o gateway pelos da sua rede.
+source /etc/network/interfaces.d/*
+
+auto lo
+iface lo inet loopback
+
+allow-hotplug enp0s3
+iface enp0s3 inet static
+    address 192.168.20.120/24
+    gateway 192.168.20.1
+
+# DNS: edite /etc/resolv.conf depois do reboot (LAB03, Passo 4)

@@ -1,0 +1,107 @@
+00;meia-noite
+00f;meia-noite em ponto
+01;uma hora
+01f;uma hora em ponto
+01m;e um minuto
+02;duas horas
+02f;duas horas em ponto
+02m;e dois minutos
+03;três horas
+03f;três horas em ponto
+03m;e três minutos
+04;quatro horas
+04f;quatro horas em ponto
+04m;e quatro minutos
+05;cinco horas
+05f;cinco horas em ponto
+05m;e cinco minutos
+06;seis horas
+06f;seis horas em ponto
+06m;e seis minutos
+07;sete horas
+07f;sete horas em ponto
+07m;e sete minutos
+08;oito horas
+08f;oito horas em ponto
+08m;e oito minutos
+09;nove horas
+09f;nove horas em ponto
+09m;e nove minutos
+10;dez horas
+10f;dez horas em ponto
+10m;e dez minutos
+11;onze horas
+11f;onze horas em ponto
+11m;e onze minutos
+12;meio-dia
+12f;meio-dia em ponto
+12m;e doze minutos
+13;uma hora
+13f;uma hora em ponto
+13m;e treze minutos
+14;duas horas
+14f;duas horas em ponto
+14m;e catorze minutos
+15;três horas
+15f;três horas em ponto
+15m;e quinze minutos
+16;quatro horas
+16f;quatro horas em ponto
+16m;e dezasseis minutos
+17;cinco horas
+17f;cinco horas em ponto
+17m;e dezassete minutos
+18;seis horas
+18f;seis horas em ponto
+18m;e dezoito minutos
+19;sete horas
+19f;sete horas em ponto
+19m;e dezanove minutos
+20;oito horas
+20f;oito horas em ponto
+20m;e vinte minutos
+21;nove horas
+21f;nove horas em ponto
+21m;e vinte e um minutos
+22;dez horas
+22f;dez horas em ponto
+22m;e vinte e dois minutos
+23;onze horas
+23f;onze horas em ponto
+23m;e vinte e três minutos
+24m;e vinte e quatro minutos
+25m;e vinte e cinco minutos
+26m;e vinte e seis minutos
+27m;e vinte e sete minutos
+28m;e vinte e oito minutos
+29m;e vinte e nove minutos
+30m;e trinta minutos
+31m;e trinta e um minutos
+32m;e trinta e dois minutos
+33m;e trinta e três minutos
+34m;e trinta e quatro minutos
+35m;e trinta e cinco minutos
+36m;e trinta e seis minutos
+37m;e trinta e sete minutos
+38m;e trinta e oito minutos
+39m;e trinta e nove minutos
+40m;e quarenta minutos
+41m;e quarenta e um minutos
+42m;e quarenta e dois minutos
+43m;e quarenta e três minutos
+44m;e quarenta e quatro minutos
+45m;e quarenta e cinco minutos
+46m;e quarenta e seis minutos
+47m;e quarenta e sete minutos
+48m;e quarenta e oito minutos
+49m;e quarenta e nove minutos
+50m;e cinquenta minutos
+51m;e cinquenta e um minutos
+52m;e cinquenta e dois minutos
+53m;e cinquenta e três minutos
+54m;e cinquenta e quatro minutos
+55m;e cinquenta e cinco minutos
+56m;e cinquenta e seis minutos
+57m;e cinquenta e sete minutos
+58m;e cinquenta e oito minutos
+59m;e cinquenta e nove minutos

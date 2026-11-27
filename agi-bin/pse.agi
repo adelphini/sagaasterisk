@@ -1,0 +1,43 @@
+#!/usr/bin/php -q
+<?php
+
+include_once("phpagi.php");
+
+
+$agi = new AGI();
+
+$servername     = getenv('SAGA_DB_HOST') ?: 'localhost';
+$username       = getenv('SAGA_DB_USER') ?: 'asterisk';
+$password       = getenv('SAGA_DB_PASS') ?: 'TROQUE_A_SENHA';   // senha via variavel de ambiente
+$dbname         = getenv('SAGA_DB_NAME') ?: 'pbxip';
+
+$servico        = explode('#',$argv[1]);
+$nota2          = $argv[2];
+$date1          = date('Y-m-d H:i:s');
+
+$agi->verbose("Executando: $argv[0]");
+$agi->verbose("Parametros: $servico - $nota2");
+
+
+// Create connection
+$conn = mysqli_connect($servername, $username, $password, $dbname);
+
+// Check connection
+if (!$conn) {
+	$agi->verbose("Fala de Conexao: " . mysqli_connect_error());
+}
+
+$sql = "UPDATE pbxip_psa SET  servico ='".$servico[1]."', nota2 = '".$nota2."' WHERE id_chamada = '".$servico[0]."'";
+
+$agi->verbose("SQL: $sql");
+
+if (mysqli_query($conn, $sql)) {
+	$agi->verbose("Nova gravacao criada com sucesso");
+} else {
+	$agi->verbose("Error: " . $sql . " " . mysqli_error($conn));
+}
+
+mysqli_close($conn);
+
+
+?>

@@ -1,0 +1,40 @@
+<?php
+$servidor_DB01 	= getenv('SAGA_DB_HOST') ?: '127.0.0.1';
+$db_DB01 	= getenv('SAGA_DB_NAME') ?: 'pbxip';
+$userDB01_ 	= getenv('SAGA_DB_USER') ?: 'asterisk';
+$pident01_1 	= getenv('SAGA_DB_PASS') ?: 'TROQUE_A_SENHA';   // senha via variavel de ambiente
+$conMy01_0 	= mysql_connect($servidor_DB01, $userDB01_, $pident01_1) or trigger_error(mysql_error(),E_USER_ERROR);
+mysql_select_db($db_DB01, $conMy01_0);
+
+if($consulta == false){
+	set_time_limit(8);
+	
+	//Desabilitar buffer de saida
+	ob_implicit_flush(false);
+	
+	//Desabilitar qualquer tipo de erro
+	error_reporting(1);
+	
+	if(!defined('STDIN')){
+		define('STDIN',fopen('php://stdin','r'));
+	}
+	if(!defined('STDOUT')){
+		define('STDOUT',fopen('php://stdout','w'));
+	}
+	if(!defined('STDERR')){
+		define('STDERR',fopen('php://stderr','w'));
+	}
+	
+	$agi = array();
+	while(!feof(STDIN)){
+		$tmp = trim(fgets(STDIN,4096));
+		if($tmp == "" || $tmp == "\n"){
+			break;
+		} else {
+			$var1 = split(":",$tmp);
+			$agi[$var1[0]] = trim($var1[1]);
+		}
+	}
+	extract($agi);
+}
+?>

@@ -1,0 +1,20 @@
+# Nunca publicar segredos
+.env
+*.env
+*.key
+*.pem
+# Copias de seguranca e temporarios
+*.bak
+*.bkp
+*.swp
+*~
+.DS_Store
+.directory
+# Audios fora do padrao do repositorio
+*.mp3
+*.ulawold
+# Musicas da bensound: licenca nao permite redistribuir os arquivos
+moh-br/mohpark/
+moh-br/outros/
+# Pacote original de audios
+Asterisk_Sounds*.tar.gz

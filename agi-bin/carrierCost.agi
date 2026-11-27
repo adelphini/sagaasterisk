@@ -1,0 +1,56 @@
+#!/usr/bin/php -q
+<?php
+
+/* * *
+ * Modelo de cobrança: Tempo mínimo/ttm/fração (3/30/6)
+ *
+ * https://fastway.com.br/fracionamento-de-chamadas-telefonicas.php
+ * * */
+
+// $fluxo    = 'ddr';
+// $uniqueid = '1532437325.6';
+// $billsec  = 7;
+$fluxo 	  = $argv[1];
+$uniqueid = $argv[2];
+$billsec  = $argv[3];
+
+function calculaCusto($billsec, $valor_minuto)
+{
+    $tempo_minimo = 3;
+    $ttm = 30;
+    $fracao = 6;
+
+    if ($billsec <= $tempo_minimo) {
+        return 0;
+    } elseif ($billsec <= $ttm) {
+        return $valor_minuto / 2;
+    } elseif ($billsec <= 60) {
+        $tempo_restante = $billsec - 30;
+        return ($valor_minuto / 2) + (ceil($tempo_restante/6) * ($valor_minuto / 10));
+    } else {
+        $minutos = floor($billsec / 60);
+        $segundos = (($billsec / 60) - $minutos) * 60;
+
+        return ($minutos * $valor_minuto) + (ceil($segundos/6) * ($valor_minuto / 10));
+    }
+}
+
+try {
+	 $conn = new \PDO('mysql:host=' . (getenv('SAGA_DB_HOST') ?: 'localhost') . ';dbname=' . (getenv('SAGA_DB_NAME') ?: 'pbxip'), getenv('SAGA_DB_USER') ?: 'asterisk', getenv('SAGA_DB_PASS') ?: 'TROQUE_A_SENHA');
+
+	 $query = "SELECT valor FROM `tab_tarifas` WHERE fluxo = '{$fluxo}'";
+
+	echo $query;
+
+	 $stmt = $conn->query($query);
+	 $result = $stmt->fetch();
+
+	 $custo = calculaCusto($billsec, $result['valor']);
+
+	 $update = "UPDATE tab_cdr SET custo = '{$custo}' WHERE uniqueid = '{$uniqueid}'";
+	 $conn->exec($update);
+
+} catch(\Exception $e) {
+	 // Caso queira adicionar um log de erro, inserir aqui
+	 exit;
+}

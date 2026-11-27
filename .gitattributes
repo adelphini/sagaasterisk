@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.gsm binary
+*.wav binary
+*.sln binary
+*.ulaw binary
+*.alaw binary
+*.g722 binary
+*.g723 binary
+*.g729 binary
