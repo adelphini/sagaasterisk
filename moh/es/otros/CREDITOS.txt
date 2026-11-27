@@ -1,0 +1,48 @@
+Musicas de espera - moh/es/otros
+Saga Asterisk SCF(TM) InCompany
+
+Todas as faixas abaixo sao de Kevin MacLeod (incompetech.com)
+Licenca: Creative Commons Attribution 4.0 (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+Convertidas para WAV 8 kHz mono 16 bits e GSM (volume normalizado).
+
+"Samba Isobel" Kevin MacLeod (incompetech.com)
+  arquivo: samba_isobel.wav / samba_isobel.gsm  | genero: jazz | duracao: 00:04:10
+  Licensed under Creative Commons: By Attribution 4.0 License
+
+"Backbay Lounge" Kevin MacLeod (incompetech.com)
+  arquivo: backbay_lounge.wav / backbay_lounge.gsm  | genero: jazz | duracao: 00:04:27
+  Licensed under Creative Commons: By Attribution 4.0 License
+
+"Apero Hour" Kevin MacLeod (incompetech.com)
+  arquivo: apero_hour.wav / apero_hour.gsm  | genero: jazz | duracao: 00:04:43
+  Licensed under Creative Commons: By Attribution 4.0 License
+
+"George Street Shuffle" Kevin MacLeod (incompetech.com)
+  arquivo: george_street_shuffle.wav / george_street_shuffle.gsm  | genero: jazz | duracao: 00:04:28
+  Licensed under Creative Commons: By Attribution 4.0 License
+
+"Dream Culture" Kevin MacLeod (incompetech.com)
+  arquivo: dream_culture.wav / dream_culture.gsm  | genero: instrumental | duracao: 00:03:34
+  Licensed under Creative Commons: By Attribution 4.0 License
+
+"Windswept" Kevin MacLeod (incompetech.com)
+  arquivo: windswept.wav / windswept.gsm  | genero: instrumental | duracao: 00:03:28
+  Licensed under Creative Commons: By Attribution 4.0 License
+
+"Autumn Day" Kevin MacLeod (incompetech.com)
+  arquivo: autumn_day.wav / autumn_day.gsm  | genero: instrumental | duracao: 00:03:05
+  Licensed under Creative Commons: By Attribution 4.0 License
+
+"Gymnopedie No. 3" Kevin MacLeod (incompetech.com)
+  arquivo: gymnopedie_no_3.wav / gymnopedie_no_3.gsm  | genero: classica | duracao: 00:02:25
+  Licensed under Creative Commons: By Attribution 4.0 License
+
+"Brandenburg Concerto No. 4 in G, Movement I (Allegro), BWV 1049" Kevin MacLeod (incompetech.com)
+  arquivo: brandenburg_no4_allegro_bwv_1049.wav / brandenburg_no4_allegro_bwv_1049.gsm  | genero: classica | duracao: 00:07:18
+  Licensed under Creative Commons: By Attribution 4.0 License
+
+"String Impromptu Number 1" Kevin MacLeod (incompetech.com)
+  arquivo: string_impromptu_number_1.wav / string_impromptu_number_1.gsm  | genero: classica | duracao: 00:06:14
+  Licensed under Creative Commons: By Attribution 4.0 License
+

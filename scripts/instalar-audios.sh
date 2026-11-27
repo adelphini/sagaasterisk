@@ -35,17 +35,15 @@ echo "Audios:"
 copiar "$REPO/sounds" "$SONS"
 
 echo "Musicas de espera:"
-copiar "$REPO/moh-br/padrao" "$MOH"
-copiar "$REPO/moh-br/espera" "$MOH/espera"
-copiar "$REPO/moh-es"        "$MOH/es"
+copiar "$REPO/moh" "$MOH"     # moh/br/{default,espera,callpark,outros}, moh/es/{default,callpark,otros}
 
-if [ -f /etc/asterisk/musiconhold.conf ] && ! grep -q '^\[espera\]' /etc/asterisk/musiconhold.conf; then
+if [ -f /etc/asterisk/musiconhold.conf ] && ! grep -q 'moh/br/default' /etc/asterisk/musiconhold.conf; then
   cp -a /etc/asterisk/musiconhold.conf "/etc/asterisk/musiconhold.conf.$(date +%Y%m%d-%H%M)"
   echo "Copia de seguranca do musiconhold.conf existente criada."
 fi
-grep -q '^\[espera\]' /etc/asterisk/musiconhold.conf 2>/dev/null || {
+grep -q 'moh/br/default' /etc/asterisk/musiconhold.conf 2>/dev/null || {
   cp "$REPO/asterisk/musiconhold.conf" /etc/asterisk/
-  echo "Instalado /etc/asterisk/musiconhold.conf da Saga (classes default, espera, es)"
+  echo "Instalado /etc/asterisk/musiconhold.conf da Saga (br: default, espera, callpark, outros; es: es, es-callpark, es-otros)"
 }
 
 chown -R asterisk:asterisk "$SONS" "$MOH" /etc/asterisk/musiconhold.conf

@@ -68,8 +68,7 @@ sagaasterisk/
 │   ├── voicemail.conf     Caixas postais de exemplo
 │   └── confbridge.conf    Sala de conferência com PIN
 ├── sounds/                Áudios por idioma (pt_BR, pt_PT, es, es_AR, en), cada um com hours/ e ivr/
-├── moh-br/               Músicas de espera (padrao, espera)
-├── moh-es/               Músicas de espera da classe es
+├── moh/                  Músicas de espera: br/{default,espera,callpark,outros}, es/{default,callpark,otros}
 ├── agi-bin/               Scripts AGI dos exemplos de aula
 ├── scripts/               instalar-audios.sh, criar_ramal_pjsip.sh, monitora_htop.sh
 ├── debian/                bashrc do instrutor e exemplo de IP fixo (interfaces)
@@ -121,7 +120,7 @@ Este repositorio reúne los archivos de configuración, los audios, la música e
 
 - Configurações e scripts deste repositório: **GPL-3.0** ([LICENSE](LICENSE)).
 - Áudios de `sounds/`: licença de cada idioma em [sounds/README.md](sounds/README.md) (pt_BR: **LGPL-2.1**, Nina Fideles – Radioagência NP; es: **CC BY-SA 2.5 ES**, voipnovatos.es).
-- Músicas de espera: licenças em [moh-br/README.md](moh-br/README.md).
+- Músicas de espera: licenças em [moh/README.md](moh/README.md).
 - O **Livro da Saga** (tradução autorizada do *Asterisk Professional Webinar Workbook* da Sangoma) é de uso exclusivo dos participantes da capacitação e **não** faz parte deste repositório.
 
 Asterisk® e Digium® são marcas registradas da Sangoma Technologies Corporation. Saga Asterisk SCF™ InCompany é o nome de uma capacitação da Academia Saper; o termo "Asterisk SCF" é usado com finalidade didática e não designa um produto diferente do Asterisk oficial. Debian é marca registrada da Software in the Public Interest, Inc. A Academia Saper não é afiliada à Sangoma Technologies.

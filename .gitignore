@@ -13,8 +13,7 @@
 # Audios fora do padrao do repositorio
 *.mp3
 *.ulawold
-# Musicas da bensound: licenca nao permite redistribuir os arquivos
-moh-br/mohpark/
-moh-br/outros/
+# Musicas da bensound: os termos nao permitem redistribuir os arquivos
+bensound*
 # Pacote original de audios
 Asterisk_Sounds*.tar.gz

@@ -1,0 +1,48 @@
+Musicas de espera - moh/br/callpark
+Saga Asterisk SCF(TM) InCompany
+
+Todas as faixas abaixo sao de Kevin MacLeod (incompetech.com)
+Licenca: Creative Commons Attribution 4.0 (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+Convertidas para WAV 8 kHz mono 16 bits e GSM (volume normalizado).
+
+"Lobby Time" Kevin MacLeod (incompetech.com)
+  arquivo: lobby_time.wav / lobby_time.gsm  | genero: jazz | duracao: 00:03:13
+  Licensed under Creative Commons: By Attribution 4.0 License
+
+"Bossa Antigua" Kevin MacLeod (incompetech.com)
+  arquivo: bossa_antigua.wav / bossa_antigua.gsm  | genero: jazz | duracao: 00:04:43
+  Licensed under Creative Commons: By Attribution 4.0 License
+
+"Cool Vibes" Kevin MacLeod (incompetech.com)
+  arquivo: cool_vibes.wav / cool_vibes.gsm  | genero: jazz | duracao: 00:03:38
+  Licensed under Creative Commons: By Attribution 4.0 License
+
+"Night in Venice" Kevin MacLeod (incompetech.com)
+  arquivo: night_in_venice.wav / night_in_venice.gsm  | genero: jazz | duracao: 00:03:38
+  Licensed under Creative Commons: By Attribution 4.0 License
+
+"Easy Lemon" Kevin MacLeod (incompetech.com)
+  arquivo: easy_lemon.wav / easy_lemon.gsm  | genero: instrumental | duracao: 00:02:06
+  Licensed under Creative Commons: By Attribution 4.0 License
+
+"Carefree" Kevin MacLeod (incompetech.com)
+  arquivo: carefree.wav / carefree.gsm  | genero: instrumental | duracao: 00:03:25
+  Licensed under Creative Commons: By Attribution 4.0 License
+
+"Morning" Kevin MacLeod (incompetech.com)
+  arquivo: morning.wav / morning.gsm  | genero: instrumental | duracao: 00:02:33
+  Licensed under Creative Commons: By Attribution 4.0 License
+
+"Gymnopedie No. 1" Kevin MacLeod (incompetech.com)
+  arquivo: gymnopedie_no_1.wav / gymnopedie_no_1.gsm  | genero: classica | duracao: 00:03:07
+  Licensed under Creative Commons: By Attribution 4.0 License
+
+"Canon in D Major" Kevin MacLeod (incompetech.com)
+  arquivo: canon_in_d_major.wav / canon_in_d_major.gsm  | genero: classica | duracao: 00:05:56
+  Licensed under Creative Commons: By Attribution 4.0 License
+
+"Prelude in C (BWV 846)" Kevin MacLeod (incompetech.com)
+  arquivo: prelude_in_c_bwv_846.wav / prelude_in_c_bwv_846.gsm  | genero: classica | duracao: 00:02:59
+  Licensed under Creative Commons: By Attribution 4.0 License
+

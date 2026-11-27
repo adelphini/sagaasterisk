@@ -1,0 +1,48 @@
+Musicas de espera - moh/br/outros
+Saga Asterisk SCF(TM) InCompany
+
+Todas as faixas abaixo sao de Kevin MacLeod (incompetech.com)
+Licenca: Creative Commons Attribution 4.0 (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+Convertidas para WAV 8 kHz mono 16 bits e GSM (volume normalizado).
+
+"Airport Lounge" Kevin MacLeod (incompetech.com)
+  arquivo: airport_lounge.wav / airport_lounge.gsm  | genero: jazz | duracao: 00:05:08
+  Licensed under Creative Commons: By Attribution 4.0 License
+
+"Smooth Lovin" Kevin MacLeod (incompetech.com)
+  arquivo: smooth_lovin.wav / smooth_lovin.gsm  | genero: jazz | duracao: 00:04:19
+  Licensed under Creative Commons: By Attribution 4.0 License
+
+"Study And Relax" Kevin MacLeod (incompetech.com)
+  arquivo: study_and_relax.wav / study_and_relax.gsm  | genero: jazz | duracao: 00:03:43
+  Licensed under Creative Commons: By Attribution 4.0 License
+
+"Evening" Kevin MacLeod (incompetech.com)
+  arquivo: evening.wav / evening.gsm  | genero: instrumental | duracao: 00:03:06
+  Licensed under Creative Commons: By Attribution 4.0 License
+
+"Summer Day" Kevin MacLeod (incompetech.com)
+  arquivo: summer_day.wav / summer_day.gsm  | genero: instrumental | duracao: 00:03:18
+  Licensed under Creative Commons: By Attribution 4.0 License
+
+"Fresh Air" Kevin MacLeod (incompetech.com)
+  arquivo: fresh_air.wav / fresh_air.gsm  | genero: instrumental | duracao: 00:04:54
+  Licensed under Creative Commons: By Attribution 4.0 License
+
+"Late Night Radio" Kevin MacLeod (incompetech.com)
+  arquivo: late_night_radio.wav / late_night_radio.gsm  | genero: instrumental | duracao: 00:04:24
+  Licensed under Creative Commons: By Attribution 4.0 License
+
+"Gymnopedie No. 2" Kevin MacLeod (incompetech.com)
+  arquivo: gymnopedie_no_2.wav / gymnopedie_no_2.gsm  | genero: classica | duracao: 00:02:39
+  Licensed under Creative Commons: By Attribution 4.0 License
+
+"Sheep May Safely Graze - BWV 208" Kevin MacLeod (incompetech.com)
+  arquivo: sheep_may_safely_graze_bwv_208.wav / sheep_may_safely_graze_bwv_208.gsm  | genero: classica | duracao: 00:03:58
+  Licensed under Creative Commons: By Attribution 4.0 License
+
+"Jesu, Joy of Man's Desiring" Kevin MacLeod (incompetech.com)
+  arquivo: jesu_joy_of_man_s_desiring.wav / jesu_joy_of_man_s_desiring.gsm  | genero: classica | duracao: 00:03:13
+  Licensed under Creative Commons: By Attribution 4.0 License
+
